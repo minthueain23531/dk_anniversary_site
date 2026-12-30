@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three years of us</title><link rel="stylesheet" href="bootstrap.min.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="welcome">
+<form id="unlock" autocomplete="off">
+<small>✧ &nbsp; Just for us &nbsp; ✧</small>
+<h1>Unlock our story</h1>
+<p id="hint"></p>
+<div class="digits">
+<label>Year<input id="yy" inputmode="numeric" maxlength="4" placeholder="YYYY" required></label>
+<label>Month<input id="mm" inputmode="numeric" maxlength="2" placeholder="MM" required></label>
+<label>Day<input id="dd" inputmode="numeric" maxlength="2" placeholder="DD" required></label>
+</div>
+<p id="notice" role="alert"></p>
+<button class="pill" type="submit">Open our story &nbsp; ♡</button>
+</form><form id="quiz" hidden lang="my" autocomplete="off">
+<small id="progressText"></small>
+<progress id="meter" max="14" aria-labelledby="progressText"></progress>
+<h2 id="prompt" tabindex="-1"></h2>
+<textarea id="answer" rows="4" aria-labelledby="prompt" placeholder="ငယ့်အဖြေလေး ဒီမှာရေးပါ…"></textarea>
+<div id="options" role="radiogroup" aria-labelledby="prompt">
+<label><input type="radio" name="choice" value="A. Yes"> A. Yes</label>
+<label><input type="radio" name="choice" value="B. No"> B. No</label>
+</div>
+<div id="review" hidden>
+<p>မေးခွန်းနဲ့ အဖြေတွေကို ကူးပြီး ကိုကို့ဆီ ပို့ပေးပါ။ ပြီးရင် ကိုကို့ဆီက Password တောင်းပြီး အောက်မှာ ရိုက်ထည့်ပေးနော်။</p>
+<textarea id="summary" readonly rows="4" aria-label="မေးခွန်းနဲ့ အဖြေအားလုံး"></textarea>
+<button type="button" id="copyAll">အမေးအဖြေအားလုံး ကူးမယ်</button>
+<div id="copyStatus" role="status"></div>
+<input type="password" autocomplete="off" id="key" placeholder="Password" aria-label="Password">
+</div>
+<div id="feedback" role="alert"></div>
+<div class="quizActions"><button type="button" id="back">← ပြန်ပြင်မယ်</button><button id="advance" class="pill" type="submit"></button></div>
+</form>
+</div>
+<div id="storyContent" hidden>
+<header id="home">
+<nav class="d-flex align-items-center justify-content-between"><a class="logo" href="#home"></a><div><a href="#story">Our story</a><a href="#gallery">Memories</a><button class="letter">♡ &nbsp; Love letter</button></div></nav>
+<div class="intro"><small id="date"></small><h1>Three years<br><em>of us</em></h1>
+<p>My favorite place is still next to you.</p>
+<a class="pill" href="#story">Explore our story &nbsp; ↓</a></div>
+<div class="spark"></div></header>
+<main class="container text-center">
+<section id="story"><small>Since our first day</small><h2>Every second with you</h2><div id="timer" class="d-flex justify-content-center"></div></section>
+<section id="gallery"><small>Our story through the years</small><h2>Little moments, big love</h2><div id="photos">
+<button id="book"><span class="cover"><span>✧ &nbsp; ♡ &nbsp; ✧</span><strong>Our Memories</strong><span id="names"></span><small>Tap to open →</small></span></button>
+<div id="controls" hidden>
+<button id="prev" aria-label="Previous page">←</button>
+<span id="number" aria-live="polite"></span>
+<button id="forward" aria-label="Next page">→</button>
+</div></div></section>
+<section><small>36 months &nbsp; ♡ &nbsp; 36 reasons</small><h2>Why I love you</h2><p id="reason" aria-live="polite"></p><button class="pill" id="next">Another reason →</button></section>
+<section class="last"><h2>Forever to go</h2><button class="pill letter">Open my letter &nbsp; ♡</button></section>
+</main>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="title"></h2><div id="inside"></div></dialog></div>
+<script src="config.js"></script><script src="photos.js"></script><script src="app.js"></script></body></html>
